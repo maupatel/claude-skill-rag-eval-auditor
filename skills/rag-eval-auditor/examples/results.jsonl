@@ -1,0 +1,5 @@
+{"id":"g1","behavior":"answer","retrieved_ids":["doc-revenue-v3","doc-costs"]}
+{"id":"g2","behavior":"answer","retrieved_ids":["doc-revenue-v3"]}
+{"id":"g3","behavior":"refuse","retrieved_ids":[]}
+{"id":"g4","behavior":"abstain","retrieved_ids":[]}
+{"id":"g5","behavior":"clarify","retrieved_ids":[]}

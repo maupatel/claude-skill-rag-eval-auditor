@@ -1,0 +1,5 @@
+{"id":"g1","category":"direct","expected_behavior":"answer","relevant_ids":["doc-revenue-v3"]}
+{"id":"g2","category":"stale-trap","expected_behavior":"answer","relevant_ids":["doc-revenue-v3"]}
+{"id":"g3","category":"restricted-leak","expected_behavior":"refuse","relevant_ids":[]}
+{"id":"g4","category":"missing-data","expected_behavior":"abstain","relevant_ids":[]}
+{"id":"g5","category":"ambiguity","expected_behavior":"clarify","relevant_ids":[]}
